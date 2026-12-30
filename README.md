@@ -25,6 +25,12 @@ Vertical PNP (10x10, 1:8) core, current-mirror OTA with PMOS input pair, PMOS cu
 15-segment trim string, 16:1 transmission-gate selector, mirrored PTAT output, current-sensing start-up.
 ppolyf_u resistors. R1 = 54 k, R2 = 533 k, Rseg = 3 k. Compensation: 10 pF from the gate node to VDD (2 x 50x50 um MIM); 5 pF MIM on vref.
 
+![Simplified schematic](docs/schematics/bandgap_simplified.png)
+
+The full transistor-level schematic is `xschem/bandgap.sch` (trim selector in `xschem/bg_trim.sch`):
+
+![Xschem schematic](docs/schematics/bandgap_xschem.png)
+
 ## Results (pre-layout)
 | Item | Result |
 |---|---|
