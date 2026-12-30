@@ -1,0 +1,10 @@
+*.raw
+*.log
+*.ext
+*.lyrdb
+__pycache__/
+.ipynb_checkpoints/
+*~
+*.swp
+simulations/
+scripts/
